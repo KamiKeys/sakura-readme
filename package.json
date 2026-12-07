@@ -1,0 +1,19 @@
+{
+  "name": "sakura-readme",
+  "version": "1.0.0",
+  "description": "Animated sumi-e branch and falling sakura petals SVG pack for GitHub profile READMEs",
+  "type": "module",
+  "scripts": {
+    "build": "node src/generate.mjs"
+  },
+  "keywords": [
+    "github-profile",
+    "readme",
+    "svg",
+    "sakura",
+    "animation",
+    "sumi-e"
+  ],
+  "author": "Javier Amado",
+  "license": "MIT"
+}
